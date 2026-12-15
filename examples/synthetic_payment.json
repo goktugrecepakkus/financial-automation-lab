@@ -1,0 +1,41 @@
+{
+  "bank": [
+    {
+      "id": "b1",
+      "ref": "r1",
+      "payer": "customer-1",
+      "net": 10000,
+      "fee": 0,
+      "rate": 1,
+      "currency": "TRY"
+    },
+    {
+      "id": "b2",
+      "ref": "r2",
+      "payer": "customer-2",
+      "net": 5000,
+      "fee": 0,
+      "rate": 1,
+      "currency": "TRY"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "invoice-1",
+      "party": "customer-1",
+      "face": 10000,
+      "book": 1,
+      "currency": "TRY",
+      "status": "active"
+    }
+  ],
+  "slips": [
+    {
+      "ref": "r1",
+      "party": "customer-1",
+      "original": null,
+      "fmt": "json",
+      "body": "[{\"invoice\":\"invoice-1\",\"amount\":10000}]"
+    }
+  ]
+}
